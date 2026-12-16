@@ -4,7 +4,7 @@
 
 - Node.js 20 or later.
 - TypeScript package with ECMAScript modules.
-- Package name: `@vinoles/ai-drivers-skills`.
+- Package name: `@wildbitca/ai-drivers-skills`.
 - No runtime dependencies; TypeScript is the development compiler.
 - Tests use the Node.js built-in test runner.
 

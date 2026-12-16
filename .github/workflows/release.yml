@@ -63,7 +63,7 @@ jobs:
     needs: quality
     runs-on: ubuntu-latest
     env:
-      PACKAGE_NAME: '@vinoles/ai-drivers-skills'
+      PACKAGE_NAME: '@wildbitca/ai-drivers-skills'
       RELEASE_TAG: ${{ github.event.release.tag_name }}
     permissions:
       contents: read
