@@ -85,7 +85,7 @@ the pull request checks, and a failed step fails the job.
 
 ## `main` branch governance
 
-The GitHub repository `TuLogic-Labs/ai-drivers-skills` has branch protection
+The GitHub repository `wildbitca/ai-drivers-skills` has branch protection
 configured for `main` with the following rules:
 
 - Pull requests are required before merging.

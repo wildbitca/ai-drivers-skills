@@ -1,15 +1,15 @@
 {
-  "name": "@vinoles/ai-drivers-skills",
+  "name": "@wildbitca/ai-drivers-skills",
   "version": "0.5.0",
   "description": "Reusable development skills for coding agents",
   "author": "Felipe Viñoles",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TuLogic-Labs/ai-drivers-skills.git"
+    "url": "git+https://github.com/wildbitca/ai-drivers-skills.git"
   },
-  "homepage": "https://github.com/TuLogic-Labs/ai-drivers-skills#readme",
+  "homepage": "https://github.com/wildbitca/ai-drivers-skills#readme",
   "bugs": {
-    "url": "https://github.com/TuLogic-Labs/ai-drivers-skills/issues"
+    "url": "https://github.com/wildbitca/ai-drivers-skills/issues"
   },
   "keywords": [
     "ai",

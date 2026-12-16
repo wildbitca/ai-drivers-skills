@@ -1,7 +1,7 @@
 # Publicación y consumo del paquete
 
 Esta guía describe cómo hacer público el repositorio y publicar la primera
-versión de `@vinoles/ai-drivers-skills` en npm. La publicación requiere una
+versión de `@wildbitca/ai-drivers-skills` en npm. La publicación requiere una
 cuenta autorizada sobre el scope `@vinoles`.
 
 ## Prerrequisitos
@@ -43,7 +43,7 @@ Un mantenedor con permisos debe cambiar la visibilidad del repositorio desde
 **Public**. Después verificar:
 
 ```bash
-gh repo view TuLogic-Labs/ai-drivers-skills \
+gh repo view wildbitca/ai-drivers-skills \
   --json isPrivate,defaultBranchRef,licenseInfo,url
 ```
 
@@ -75,7 +75,7 @@ la versión siguiendo la política del proyecto.
 Comprobar el registro y la metadata pública:
 
 ```bash
-npm view @vinoles/ai-drivers-skills version dist-tags repository homepage bugs
+npm view @wildbitca/ai-drivers-skills version dist-tags repository homepage bugs
 ```
 
 Crear un consumidor temporal fuera del checkout del paquete:
@@ -84,7 +84,7 @@ Crear un consumidor temporal fuera del checkout del paquete:
 mkdir -p /tmp/ai-drivers-npm-consumer
 cd /tmp/ai-drivers-npm-consumer
 npm init -y
-npm install --save-dev @vinoles/ai-drivers-skills
+npm install --save-dev @wildbitca/ai-drivers-skills
 npx --no-install ai-drivers list
 npx --no-install ai-drivers install code-explanation --language en
 ```
@@ -129,15 +129,15 @@ La relación de confianza se configura una vez en npm con una cuenta autorizada
 sobre el scope:
 
 ```bash
-npm trust github @vinoles/ai-drivers-skills \
+npm trust github @wildbitca/ai-drivers-skills \
   --file release.yml \
-  --repository TuLogic-Labs/ai-drivers-skills \
+  --repository wildbitca/ai-drivers-skills \
   --allow-publish \
   --yes
 ```
 
 La configuración debe referirse exactamente a `release.yml` y al repositorio
-`TuLogic-Labs/ai-drivers-skills`. El job de publicación usa `id-token: write` y
+`wildbitca/ai-drivers-skills`. El job de publicación usa `id-token: write` y
 `npm publish --access public --provenance`; no requiere un token npm persistente
 en GitHub Secrets. Trusted Publishing requiere npm 11.15.0 o posterior.
 
@@ -145,7 +145,7 @@ en GitHub Secrets. Trusted Publishing requiere npm 11.15.0 o posterior.
 
 Después de publicar, el workflow consulta durante una ventana acotada:
 
-- la versión exacta `@vinoles/ai-drivers-skills@X.Y.Z`;
+- la versión exacta `@wildbitca/ai-drivers-skills@X.Y.Z`;
 - el tag `latest` apuntando a `X.Y.Z`;
 - la instalación en un consumidor temporal;
 - `ai-drivers list` y una instalación de skill sin `locales/`.

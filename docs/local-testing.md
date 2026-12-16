@@ -60,7 +60,7 @@ npx ai-drivers install --all --language fr
 In the consumer repository:
 
 ```bash
-npm install --no-save github:TuLogic-Labs/ai-drivers-skills#main
+npm install --no-save github:wildbitca/ai-drivers-skills#main
 npx ai-drivers list
 npx ai-drivers install spec-driven-development --language es
 ```
@@ -69,7 +69,7 @@ A specific branch can also be tested:
 
 ```bash
 npm install --no-save \
-  github:TuLogic-Labs/ai-drivers-skills#<branch-name>
+  github:wildbitca/ai-drivers-skills#<branch-name>
 ```
 
 When installing from GitHub, npm clones the repository and prepares the package using its build scripts before installing it.
@@ -87,7 +87,7 @@ ai-drivers install --all
 It can also be installed globally directly from GitHub:
 
 ```bash
-npm install -g github:TuLogic-Labs/ai-drivers-skills#main
+npm install -g github:wildbitca/ai-drivers-skills#main
 ```
 
 Global installations do not need `--no-save`.
@@ -97,13 +97,13 @@ Global installations do not need `--no-save`.
 If it was installed as a local consumer dependency:
 
 ```bash
-npm uninstall @vinoles/ai-drivers-skills
+npm uninstall @wildbitca/ai-drivers-skills
 ```
 
 If it was installed globally:
 
 ```bash
-npm uninstall -g @vinoles/ai-drivers-skills
+npm uninstall -g @wildbitca/ai-drivers-skills
 ```
 
 Uninstalling the package does not remove skills already copied by the CLI into the consumer project. If they are no longer needed, remove them manually from that project:

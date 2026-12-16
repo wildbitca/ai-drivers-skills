@@ -1,7 +1,7 @@
 # Repository instructions
 
 - This repository packages the author's reusable, stack-agnostic development skills so they can be installed into other projects instead of copied and adapted manually; keep the skills generic and rely on `.agents/skills-context.md` for project-specific stack, commands, architecture, conventions, and limits.
-- This is a Node.js >=20 TypeScript package (`@vinoles/ai-drivers-skills`) with no runtime dependencies; source lives in `src/` and distributable skill content lives in `skill-definitions/`.
+- This is a Node.js >=20 TypeScript package (`@wildbitca/ai-drivers-skills`) with no runtime dependencies; source lives in `src/` and distributable skill content lives in `skill-definitions/`.
 - Run `npm install` before development, then `npm run check` for typechecking, `npm run build` to emit `dist/`, and `npm test` for the build plus the Node test runner.
 - The only automated test is `src/installer.test.ts`; it is compiled to `dist/installer.test.js`, so `npm test` is the focused verification command.
 - `dist/` is generated and gitignored; edit `src/` rather than compiled files, and rebuild before exercising `node dist/cli.js`.

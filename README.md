@@ -27,7 +27,7 @@ projects. GitHub installation remains available for branch testing.
 Install the published package as a development dependency:
 
 ```bash
-npm install --save-dev @vinoles/ai-drivers-skills
+npm install --save-dev @wildbitca/ai-drivers-skills
 ```
 
 Use the project-local CLI to inspect and install skills:
@@ -42,14 +42,14 @@ npx --no-install ai-drivers install --all --language en
 Install the package from the default branch:
 
 ```bash
-npm install --no-save github:TuLogic-Labs/ai-drivers-skills#main
+npm install --no-save github:wildbitca/ai-drivers-skills#main
 ```
 
 To test another branch, replace `<branch-name>`:
 
 ```bash
 npm install --no-save \
-  github:TuLogic-Labs/ai-drivers-skills#<branch-name>
+  github:wildbitca/ai-drivers-skills#<branch-name>
 ```
 
 The commands below use the `ai-drivers` executable provided by the installed
@@ -475,6 +475,6 @@ npm test
 node dist/cli.js list
 ```
 
-The package is published as `@vinoles/ai-drivers-skills`. Future releases use
+The package is published as `@wildbitca/ai-drivers-skills`. Future releases use
 the same package name and expose the `ai-drivers` executable through `npx` or
 the package manager used by the consumer.
